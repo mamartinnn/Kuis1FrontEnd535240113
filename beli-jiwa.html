@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Beli Asuransi Jiwa</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+  <div class="brand">AsuranKu</div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="signup.html">Sign Up</a>
+    <a href="history.html">History</a>
+  </nav>
+</header>
+
+
+  <div class="container">
+    <div class="card">
+      <h3>Form Pembelian Asuransi Jiwa</h3>
+      <div id="msg"></div>
+
+      <div class="form-row"><label>Nama Lengkap</label><input id="jiwaNama" type="text"></div>
+      <div class="form-row"><label>Tanggal Lahir</label><input id="jiwaTanggal" type="date"></div>
+      <div class="form-row">
+        <label>Besaran Pertanggungan</label>
+        <select id="jiwaPertanggungan">
+          <option value="1000000000">Rp1.000.000.000</option>
+          <option value="2000000000">Rp2.000.000.000</option>
+          <option value="3500000000">Rp3.500.000.000</option>
+          <option value="5000000000">Rp5.000.000.000</option>
+          <option value="10000000000">Rp10.000.000.000</option>
+        </select>
+      </div>
+
+      <button class="btn" onclick="hitungPremiJiwa()">Hitung Premi</button>
+      <div id="premiResult"></div>
+      <a href="checkout.html" class="btn">Checkout</a>
+    </div>
+  </div>
+  <script src="apps.js/app.js"></script>
+</body>
+</html>

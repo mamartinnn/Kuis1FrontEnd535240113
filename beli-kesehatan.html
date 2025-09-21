@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Beli Asuransi Kesehatan</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Histori</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h3>Form Pembelian Asuransi Kesehatan</h3>
+      <div id="msg"></div>
+      <div class="form-row">
+        <label>Nama Lengkap</label>
+        <input id="kesehatanNama" type="text" placeholder="Nama Lengkap">
+      </div>
+      <div class="form-row">
+        <label>Tanggal Lahir</label>
+        <input id="kesehatanTanggal" type="date"  placeholder="Tanggal Lahir">
+      </div>
+      <div class="form-row">
+        <label>Pekerjaan</label>
+        <input id="kesehatanJob" type="text">
+      </div>
+      <div class="form-row">
+        <label>Merokok?</label>
+        <select id="kesehatanSmoke">
+          <option value="0">Tidak</option>
+          <option value="1">Ya</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Hipertensi?</label>
+        <select id="kesehatanHipertensi">
+          <option value="0">Tidak</option>
+          <option value="1">Ya</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Diabetes?</label>
+        <select id="kesehatanDiabetes">
+          <option value="0">Tidak</option>
+          <option value="1">Ya</option>
+        </select>
+      </div>
+      <button class="btn" onclick="hitungPremiKesehatan()">Hitung Premi</button>
+      <div id="premiResult"></div>
+      <a href="checkout.html" class="btn">Checkout</a>
+    </div>
+  </div>
+  <script src="apps.js/app.js"></script>
+</body>
+</html>

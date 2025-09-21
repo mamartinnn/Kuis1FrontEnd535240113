@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Asuransi Jiwa - Detail</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Histori</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="img/detail-jiwa-logo.jpg" alt="Asuransi Jiwa" class="img-detail-jiwa">
+      <h3>Asuransi Jiwa</h3>
+      <p>Memberikan jaminan finansial kepada keluarga jika terjadi risiko meninggal dunia.</p>
+      <p>Pilihan pertanggungan hingga Rp10 miliar.</p>
+      <a href="beli-jiwa.html" class="btn">Beli Sekarang</a>
+
+      <!-- Terms -->
+      <div class="terms-card">
+        <h4 onclick="toggleTerms('jiwa')" class="terms-title">📜 Syarat & Ketentuan</h4>
+        <div id="terms-jiwa" class="terms-content">
+          <ul>
+            <li>Premi dihitung berdasarkan usia pemegang polis.</li>
+            <li>Pertanggungan: Rp1 miliar – Rp10 miliar.</li>
+            <li>Pembayaran premi dilakukan bulanan.</li>
+            <li>Polis aktif minimal 1 tahun sebelum klaim.</li>
+            <li>Dokumen wajib: KTP, KK, hasil medical check-up (usia > 50 tahun).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script/terms.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asuransi Marketplace - Home</title>
+  <link rel="stylesheet" href="style/index.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html" >Home</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+
+  <section class="main-grid">
+    <h1>Temukan Asuransi Terbaik Untuk Anda</h1>
+    <p>Asuransi untuk mobil, jiwa, dan kesehatan anda. Terpecaya dan Aman.</p><br>
+    <a href="#products" class="btn">Lihat Produk</a>
+    <br>
+    <br>
+    <br>
+      <h2>Tentang AsuranKu</h2>
+    <p>
+      AsuranKu adalah marketplace asuransi digital yang memudahkan Anda 
+      memilih produk asuransi sesuai kebutuhan. Kami menawarkan berbagai
+      jenis asuransi mulai dari asuransi kesehatan, asuransi mobil, hingga asuransi jiwa.
+  </section>
+   
+  <section id="products" class="products">
+    <h2>Pilihan Produk Asuransi</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Asuransi Kesehatan</h3>
+        <p>Perlindungan kesehatan untuk Anda dan keluarga dengan berbagai manfaat.</p>
+        <a href="detail-kesehatan.html" class="btn-card">Detail</a>
+      </div>
+      <div class="card">
+        <h3>Asuransi Mobil</h3>
+        <p>Lindungi kendaraan Anda dari risiko kecelakaan, pencurian, dan kerusakan.</p>
+        <a href="detail-mobil.html" class="btn-card">Detail</a>
+      </div>
+      <div class="card">
+        <h3>Asuransi Jiwa</h3>
+        <p>Memberikan ketenangan finansial bagi keluarga tercinta di masa depan.</p>
+        <a href="detail-jiwa.html" class="btn-card">Detail</a>
+      </div>
+    </div>
+  </section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h3>AsuranKu</h3>
+      <p>Solusi Asuransi Mudah, Cepat, dan Terpercaya</p>
+    </div>
+
+    <div class="footer-contact">
+      <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+      <p><i class="fas fa-envelope"></i> support@asuranku.com</p>
+    </div>
+
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; 2025 Asuranku. All rights reserved.</p>
+</footer>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script>
+  document.querySelector('.btn').addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector('#products').scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+</script>

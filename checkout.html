@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Histori</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h3>Checkout</h3>
+      <p>Metode Pembayaran:</p>
+      <div class="form-row">
+        <select>
+          <option>Transfer Bank</option>
+          <option>E-Wallet (OVO, GoPay, Dana)</option>
+          <option>Kartu Kredit</option>
+        </select>
+      </div>
+      <p>Total Premi: <span id="checkoutPremi">Rp0</span></p>
+      <button class="btn" onclick="selesaiCheckout()">Bayar</button>
+    </div>
+  </div>
+  <script src="apps.js/app.js"></script>
+</body>
+</html>

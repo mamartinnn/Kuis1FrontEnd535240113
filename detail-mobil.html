@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Asuransi Mobil - Detail</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Histori</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="img/detail-mobil-logo.png" alt="Asuransi Mobil" class="img-detail-mobil">
+      <h3>Asuransi Mobil</h3>
+      <p>Proteksi kendaraan Anda dari risiko kecelakaan, kehilangan, dan kerusakan.</p>
+      <p>Fitur: Perlindungan menyeluruh, jaringan bengkel luas, bantuan 24 jam.</p>
+      <a href="beli-mobil.html" class="btn">Beli Sekarang</a>
+
+      <!-- Terms -->
+      <div class="terms-card">
+        <h4 onclick="toggleTerms('mobil')" class="terms-title">📜 Syarat & Ketentuan</h4>
+        <div id="terms-mobil" class="terms-content">
+          <ul>
+            <li>Premi dihitung berdasarkan usia & harga mobil.</li>
+            <li>Kendaraan harus lulus inspeksi sebelum polis aktif.</li>
+            <li>Dokumen wajib: STNK, BPKB, KTP pemilik.</li>
+            <li>Klaim hanya berlaku untuk kerusakan/kecelakaan tertera di polis.</li>
+            <li>Asuransi tidak mencakup balap, rally, atau penggunaan komersial tanpa izin.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script/terms.js"></script>
+</body>
+</html>

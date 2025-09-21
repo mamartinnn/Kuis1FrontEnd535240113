@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Asuransi Kesehatan - Detail</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Histori</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="img/detail-kesehatan-logo.png" alt="Asuransi Kesehatan" class="img-detail-kesehatan">
+      <h3>Asuransi Kesehatan</h3>
+      <p>Produk ini melindungi kesehatan Anda dengan premi terjangkau.</p>
+      <p>Fasilitas: Rawat inap, rawat jalan, operasi, dan emergency 24 jam.</p>
+      <a href="beli-kesehatan.html" class="btn">Beli Sekarang</a>
+
+      <!-- Terms -->
+      <div class="terms-card">
+        <h4 onclick="toggleTerms('kesehatan')" class="terms-title">📜 Syarat & Ketentuan</h4>
+        <div id="terms-kesehatan" class="terms-content">
+          <ul>
+            <li>Premi dihitung berdasarkan usia & riwayat kesehatan.</li>
+            <li>Tidak menanggung penyakit yang sudah ada sebelum pendaftaran.</li>
+            <li>Dokumen wajib: KTP, KK, hasil medical check-up.</li>
+            <li>Klaim harus disertai bukti rawat inap/medis resmi.</li>
+            <li>Perlindungan berlaku hanya selama polis aktif.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script/terms.js"></script>
+</body>
+</html>

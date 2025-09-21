@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Beli Asuransi Mobil</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">AsuranKu</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Histori</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h3>Form Pembelian Asuransi Mobil</h3>
+      <div id="msg"></div>
+
+      <div class="form-row"><label>Merk Mobil</label><input id="mobilMerk" type="text"></div>
+      <div class="form-row"><label>Jenis Mobil</label><input id="mobilJenis" type="text"></div>
+      <div class="form-row"><label>Tahun Pembuatan</label><input id="mobilTahun" type="number"></div>
+      <div class="form-row"><label>Harga Mobil</label><input id="mobilHarga" type="number"></div>
+      <div class="form-row"><label>Nomor Plat</label><input id="mobilPlat" type="text"></div>
+      <div class="form-row"><label>Nomor Mesin</label><input id="mobilMesin" type="text"></div>
+      <div class="form-row"><label>Nomor Rangka</label><input id="mobilRangka" type="text"></div>
+      <div class="form-row"><label>Nama Pemilik</label><input id="mobilPemilik" type="text"></div>
+      <div class="form-row"><label>Foto Kendaraan</label><input type="file" multiple></div>
+
+      <button class="btn" onclick="hitungPremiMobil()">Hitung Premi</button>
+      <div id="premiResult"></div>
+      <a href="checkout.html" class="btn">Checkout</a>
+    </div>
+  </div>
+  <script src="apps.js/app.js"></script>
+</body>
+</html>
